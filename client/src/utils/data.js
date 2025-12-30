@@ -1,0 +1,115 @@
+export const category = [
+  {
+    img: "https://assets.myntassets.com/dpr_1.5,q_60,w_400,c_limit,fl_progressive/assets/images/24439364/2023/8/10/a157968c-bc17-4fa8-b805-31f930c47b381691681709790MenBlackSolidSlimFitFormalBlazer1.jpg",
+    name: "Casual Wear",
+    off: "20-40% OFF",
+  },
+  {
+    img: "https://assets.myntassets.com/dpr_1.5,q_60,w_400,c_limit,fl_progressive/assets/images/24439364/2023/8/10/a157968c-bc17-4fa8-b805-31f930c47b381691681709790MenBlackSolidSlimFitFormalBlazer1.jpg",
+    name: "Formal Wear",
+    off: "10-20% OFF",
+  },
+  {
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqR8nb8uO-HERwcu2eIWBFaSY7DC_KaX19hvBNApYgTgacS1Hhhx8WJOY_-jacJnwzXqY&usqp=CAU",
+    name: "Winter Wear",
+    off: "20-40% OFF",
+  },
+  {
+    img: "https://images.bewakoof.com/utter/content/2484/content_western_dress_3.jpg",
+    name: "Western Wear",
+    off: "30-40% OFF",
+  },
+  {
+    img: "https://assets0.mirraw.com/images/11782208/3283579_long_webp.webp?1696934926",
+    name: "Ethnic Wear",
+    off: "10-40% OFF",
+  },
+  {
+    img: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    name: "Footwear",
+    off: "25-35% OFF",
+  },
+  {
+    img: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    name: "Accessories",
+    off: "20-30% OFF",
+  },
+  {
+    img: "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    name: "Kids",
+    off: "30-50% OFF",
+  },
+];
+
+export const filter = [
+  {
+    name: "Product Categories",
+    value: "category",
+    items: [
+      "Men",
+      "Women",
+      "Kids",
+      "Bags",
+      "Accessories",
+      "Casual Wear",
+      "Formal Wear",
+      "Winter Wear",
+      "Ethnic Wear",
+      "Western Wear",
+      "Footwear",
+      "Jewelry",
+      "Electronics",
+      "Sports",
+      "Athletic",
+      "Traditional",
+      "Boys",
+      "Girls",
+      "Unisex",
+      "Summer",
+      "T-Shirts",
+      "Shirts",
+      "Jeans",
+      "Dresses",
+      "Jackets",
+      "Blazers",
+      "Sweaters",
+      "Shoes",
+      "Boots",
+      "Sneakers",
+      "Wallets",
+      "Eyewear",
+      "Hats",
+      "Scarves",
+      "Backpacks",
+      "Handbags",
+      "Tote Bags",
+    ],
+  },
+  {
+    name: "Filter by Price",
+    value: "price",
+    items: [
+      "Under $25",
+      "$25 - $50",
+      "$50 - $100",
+      "$100 - $200",
+      "Over $200"
+    ],
+  },
+  {
+    name: "Filter by Size",
+    value: "size",
+    items: ["XS", "S", "M", "L", "XL", "XXL", "One Size", "Free Size", "2-3Y", "4-5Y", "6-7Y", "8-9Y", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "30", "32", "34", "36"],
+  },
+  {
+    name: "Filter by Discount",
+    value: "discount",
+    items: [
+      "Under 10%",
+      "10% - 20%",
+      "20% - 30%",
+      "30% - 40%",
+      "Over 40%"
+    ],
+  },
+];
